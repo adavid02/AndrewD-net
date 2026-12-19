@@ -7,140 +7,188 @@
 <meta name="description" content="Andrew Davidson: operations and program leader in aerospace and defense manufacturing who builds AI-enabled tools for program teams.">
 <!-- Keeps the page out of search results. Delete this line (and robots.txt) when you want Google to list the site. -->
 <meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#16302a">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2316302a'/%3E%3Cpath d='M6 24 13 11l4 6 3-4 6 11Z' fill='%23e0874f'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,500..800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:light dark;
---bg:light-dark(#ffffff,#0e1a2b);
---ink:light-dark(#13243a,#e6eef7);
---soft:light-dark(#4a5d75,#a9bbd0);
---band:light-dark(#eef4fa,#132339);
---line:light-dark(#d6e2ee,#24384f);
---deep:#16324f;
---accent:light-dark(#d9532f,#ff8a5c);
---r1:light-dark(#c9dcee,#1d3550);--r2:light-dark(#9dbfdd,#25456a);--r3:light-dark(#6c98c3,#2f5884);--r4:light-dark(#3f6f9e,#3a6a9c);--r5:light-dark(#1f4870,#4b7fb3);
---sky1:light-dark(#fde7d6,#1b2b45);--sky2:light-dark(#eaf3fb,#0e1a2b);--sun:light-dark(#ff9a6b,#ffb38a)}
+--bg:light-dark(#eef1ec,#0f1c18);
+--surface:light-dark(#ffffff,#152620);
+--ink:light-dark(#13241f,#e7eee9);
+--soft:light-dark(#4b5d56,#a6b7ad);
+--line:light-dark(#d3dcd5,#26392f);
+--accent:light-dark(#b0512a,#e88a52);
+--moss:light-dark(#5f7f5c,#8fb08a);
+--forest:#16302a;--forest2:#0f231e;--topo:#9cc3ab;--copper:#e88a52;--mist:#c5d6cc;
+--display:Archivo,"Arial Narrow",system-ui,sans-serif;--mono:"JetBrains Mono",ui-monospace,SFMono-Regular,Menlo,monospace}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth;scroll-padding-top:72px}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;overflow-x:clip}
-h1,h2,h3{font-family:Sora,Inter,system-ui,sans-serif;line-height:1.08;margin:0}
-h2{font-size:clamp(28px,4vw,40px);margin-bottom:18px}
-h3{font-size:19px;line-height:1.25}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.62 Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:var(--display);font-stretch:118%;line-height:1.04;margin:0;letter-spacing:-.01em}
+h2{font-size:clamp(30px,4.6vw,46px);font-weight:800;margin-bottom:18px}
+h3{font-size:19px;font-weight:700;line-height:1.2}
 p{margin:0 0 14px}
 a{color:inherit}
-.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
-section{padding:72px 0}
-@media(max-width:560px){section{padding:56px 0}.card{padding:20px}.wrap{padding:0 16px}}
+.wrap{max-width:1160px;margin:0 auto;padding:0 22px}
+section{padding:84px 0}
 .lede{color:var(--soft);font-size:18px;max-width:62ch}
-
-/* nav */
-header{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
-header .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;height:60px}
-.mark{font-family:Sora,sans-serif;font-weight:700;font-size:18px;text-decoration:none}
-.mark span{color:var(--accent)}
-nav{display:flex;gap:4px;overflow-x:auto}
-nav a{text-decoration:none;font-size:15px;color:var(--soft);padding:10px 10px;border-radius:8px;white-space:nowrap}
-nav a:hover,nav a:focus-visible{color:var(--ink);background:var(--band)}
-@media(max-width:560px){header .wrap{gap:8px;padding:0 14px}.mark{font-size:17px}nav{gap:0}nav a{font-size:14px;padding:10px 7px}}
-
+.sec{display:flex;align-items:center;gap:10px;font:500 13px/1 var(--mono);color:var(--accent);margin:0 0 16px}
+.sec::after{content:"";height:1px;width:56px;background:currentColor;opacity:.5}
+.topo{display:block;fill:none}
+.c1{stroke-width:1;opacity:.55;vector-effect:non-scaling-stroke}
+.c2{stroke-width:1.8;vector-effect:non-scaling-stroke}
+.rule{display:block;width:100%;height:34px;color:var(--line)}
+.rule path{fill:none;stroke:currentColor;stroke-width:1.5;vector-effect:non-scaling-stroke}
+/* header */
+header{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--bg) 86%,transparent);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:14px;height:60px}
+.mark{display:flex;align-items:center;gap:8px;font:800 19px/1 var(--display);font-stretch:125%;text-decoration:none;white-space:nowrap}
+.mark svg{width:20px;height:16px;fill:var(--accent)}
+nav{display:flex;gap:2px;overflow-x:auto;scrollbar-width:none}
+nav a{position:relative;text-decoration:none;font-size:15px;font-weight:500;color:var(--soft);padding:10px 11px;border-radius:8px;white-space:nowrap}
+nav a:hover{color:var(--ink)}
+nav a::after{content:"";position:absolute;left:11px;right:11px;bottom:5px;height:2px;background:var(--accent);transform:scaleX(0);transform-origin:left;transition:transform .25s}
+nav a:hover::after{transform:scaleX(1)}
+a:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
 /* hero */
-.hero{position:relative;padding:0;background:linear-gradient(180deg,var(--sky1),var(--sky2) 70%);overflow:hidden}
-.hero .wrap{position:relative;z-index:2;padding-top:72px;padding-bottom:clamp(190px,30vw,320px)}
-.hero h1{font-size:clamp(40px,6.5vw,68px);max-width:14ch}
-.hero .lede{margin-top:18px;color:var(--ink);opacity:.85}
-.place{display:inline-block;font-size:14px;color:var(--soft);margin-bottom:18px}
-.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
-.btn{display:inline-flex;align-items:center;min-height:46px;padding:0 20px;border-radius:999px;font-weight:600;text-decoration:none;border:2px solid var(--ink);font-size:15.5px;background:transparent;color:var(--ink);cursor:pointer;font-family:inherit}
-.btn.main{background:var(--deep);border-color:var(--deep);color:#fff}
-:root[data-theme=dark] .btn.main{background:#e6eef7;border-color:#e6eef7;color:#0e1a2b}
-@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .btn.main{background:#e6eef7;border-color:#e6eef7;color:#0e1a2b}}
-.btn:focus-visible,nav a:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
-.ridges{position:absolute;left:0;right:0;bottom:0;width:100%;height:clamp(220px,36vw,420px);z-index:1;display:block}
-
-/* figures */
-.figs{background:var(--deep);color:#fff;padding:44px 0}
-.figs .wrap{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px}
-.fig b{display:block;font-family:Sora,sans-serif;font-size:clamp(30px,4vw,44px);line-height:1}
-.fig span{display:block;margin-top:8px;font-size:14.5px;color:#c7d8ea}
-@media(max-width:760px){.figs .wrap{grid-template-columns:repeat(2,minmax(0,1fr))}}
-
-/* about + capabilities */
-.two{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:48px;align-items:start}
-@media(max-width:860px){.two{grid-template-columns:minmax(0,1fr)}}
-.caps{display:grid;gap:14px}
-.cap{padding:18px 20px;border:1px solid var(--line);border-radius:14px;background:var(--bg)}
-.cap h3{font-size:17px;margin-bottom:6px}
-.cap p{margin:0;color:var(--soft);font-size:15px}
-
+.hero{position:relative;background:radial-gradient(120% 90% at 78% 40%,#1d3d34 0%,var(--forest) 55%,var(--forest2) 100%);color:#fff;padding:0;overflow:hidden;isolation:isolate}
+.hero .art{position:absolute;inset:0;width:100%;height:100%;z-index:-1;stroke:var(--topo);stroke-opacity:.34}
+.hero .bm{fill:var(--copper)}
+.hero .bm-t{font:500 13px var(--mono);fill:var(--mist)}
+.hero .inner{padding-top:clamp(64px,10vw,120px);padding-bottom:56px}
+.place{display:inline-flex;align-items:center;gap:10px;font:500 13px/1.4 var(--mono);color:var(--mist);margin-bottom:22px;padding:7px 12px;border:1px solid rgba(197,214,204,.28);border-radius:999px;background:rgba(15,35,30,.45)}
+.place i{width:8px;height:8px;border-radius:50%;background:var(--copper);box-shadow:0 0 0 4px rgba(232,138,82,.22)}
+.hero h1{font-size:clamp(38px,6.6vw,76px);font-weight:800;font-stretch:122%;max-width:15ch;line-height:1;text-wrap:balance}
+.hero h1 em{font-style:normal;color:var(--copper)}
+.hero .lede{margin-top:22px;color:#d6e3db;max-width:58ch}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:0 22px;border-radius:10px;font:600 15.5px/1 Inter,system-ui,sans-serif;text-decoration:none;border:1.5px solid currentColor;background:transparent;color:inherit;cursor:pointer;transition:transform .18s,background .18s,color .18s,box-shadow .18s}
+.btn svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round;transition:transform .18s}
+.btn:hover{transform:translateY(-2px)}
+.btn:hover svg{transform:translateX(3px)}
+.btn.main{background:var(--copper);border-color:var(--copper);color:#1e120b;box-shadow:0 8px 22px -10px rgba(232,138,82,.8)}
+.btn.ghost{color:#fff;border-color:rgba(255,255,255,.45)}
+.btn.ghost:hover{background:rgba(255,255,255,.08)}
+.legend{position:relative;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;margin-top:clamp(48px,8vw,96px);border-top:1px solid rgba(197,214,204,.25)}
+.fig{padding:22px 22px 0 0}
+.fig+.fig{padding-left:22px;border-left:1px solid rgba(197,214,204,.18)}
+.fig b{display:block;font:800 clamp(34px,4.4vw,50px)/1 var(--display);font-stretch:125%;color:var(--copper);white-space:nowrap}
+.fig span{display:block;margin-top:10px;font-size:14.5px;line-height:1.45;color:var(--mist)}
+.edge{display:block;width:100%;height:clamp(40px,6vw,80px);margin-top:44px;fill:var(--bg)}
+/* about */
+.two{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:56px;align-items:start}
+.caps{display:grid;gap:12px}
+.cap{display:flex;gap:16px;padding:18px 20px;background:var(--surface);border:1px solid var(--line);border-radius:14px;transition:transform .2s,border-color .2s,box-shadow .2s}
+.cap:hover{transform:translateX(4px);border-color:color-mix(in srgb,var(--accent) 55%,var(--line))}
+.cap svg{flex:none;width:34px;height:34px;padding:7px;border-radius:9px;background:color-mix(in srgb,var(--moss) 16%,transparent);fill:none;stroke:var(--moss);stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.cap h3{font-size:17px;margin:2px 0 5px}
+.cap p{margin:0;color:var(--soft);font-size:15px;line-height:1.5}
 /* work */
-.alt{background:var(--band)}
-.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;margin-top:28px}
-@media(max-width:760px){.cards{grid-template-columns:minmax(0,1fr)}}
-.card{background:var(--bg);border-radius:18px;padding:26px;border:1px solid var(--line)}
-.card.big{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:28px;align-items:center}
-@media(max-width:860px){.card.big{grid-template-columns:minmax(0,1fr)}}
-.kind{font-size:13.5px;font-weight:600;color:var(--accent);margin-bottom:8px;display:block}
-.card ul{margin:12px 0 0;padding-left:18px;color:var(--soft);font-size:15.5px}
-.card li{margin-bottom:6px}
-.flow{display:grid;gap:10px}
-.step{display:flex;gap:12px;align-items:center;background:var(--band);border-radius:12px;padding:12px 14px;font-size:15px}
-.step i{flex:none;width:30px;height:30px;border-radius:50%;display:grid;place-items:center;background:var(--deep);color:#fff;font-style:normal;font-weight:600;font-size:14px}
-.big-num{font-family:Sora,sans-serif;font-size:44px;color:var(--accent);line-height:1;white-space:nowrap}
-.stat{display:grid;gap:8px;padding:14px 2px 0;color:var(--soft);font-size:15px}
-
+.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;margin-top:34px}
+.card{position:relative;background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:28px;transition:transform .22s,box-shadow .22s,border-color .22s}
+.card:hover{transform:translateY(-4px);border-color:color-mix(in srgb,var(--accent) 45%,var(--line));box-shadow:0 18px 40px -24px rgba(20,40,34,.45)}
+.kind{display:inline-block;font:500 12.5px/1 var(--mono);color:var(--accent);margin-bottom:12px}
+.card h3{font-size:21px}
+.card ul{margin:14px 0 0;padding:0;list-style:none;color:var(--soft);font-size:15.5px}
+.card li{position:relative;padding-left:20px;margin-bottom:8px;line-height:1.5}
+.card li::before{content:"";position:absolute;left:2px;top:.6em;width:7px;height:7px;border:1.5px solid var(--moss);transform:rotate(45deg)}
+.case{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:40px;padding:clamp(26px,4vw,44px);background:radial-gradient(110% 120% at 100% 0%,#1f4036 0%,var(--forest) 50%,var(--forest2) 100%);color:#fff;border:0;overflow:hidden;isolation:isolate}
+.case .art{position:absolute;inset:0;width:100%;height:100%;z-index:-1;stroke:var(--topo);stroke-opacity:.16}
+.case .kind{color:var(--copper)}
+.case h3{font-size:clamp(24px,3vw,32px);font-weight:800}
+.case ul{color:#d3e1d8}
+.case li::before{border-color:var(--copper)}
+.case:hover{box-shadow:0 26px 50px -26px rgba(10,30,24,.8)}
+.flow{list-style:none;margin:0;padding:0;display:grid;gap:0}
+.flow li{position:relative;display:flex;gap:14px;align-items:flex-start;padding:0 0 18px;font-size:15.5px;color:#e4ede7;line-height:1.45}
+.flow li::before{content:"";position:absolute;left:15px;top:32px;bottom:0;border-left:2px dashed rgba(197,214,204,.35)}
+.flow li:last-child::before{display:none}
+.flow b{flex:none;display:grid;place-items:center;width:32px;height:32px;border-radius:50%;border:2px solid var(--copper);font:500 13px var(--mono);color:var(--copper);background:var(--forest2)}
+.flow span{padding-top:5px}
+.stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:8px}
+.stat{padding:16px;border-radius:12px;background:rgba(255,255,255,.06);border:1px solid rgba(197,214,204,.18)}
+.stat b{display:block;font:800 clamp(30px,3.6vw,40px)/1 var(--display);font-stretch:125%;color:var(--copper);white-space:nowrap}
+.stat span{display:block;margin-top:8px;font-size:14px;line-height:1.4;color:var(--mist)}
 /* timeline */
-.tl{margin-top:28px;border-left:2px solid var(--line);padding-left:26px;display:grid;gap:30px}
-.job{position:relative}
-.job::before{content:"";position:absolute;left:-34px;top:6px;width:14px;height:14px;border-radius:50%;background:var(--bg);border:3px solid var(--r4)}
-.job.now::before{background:var(--accent);border-color:var(--accent)}
-.when{font-size:14px;color:var(--soft);font-weight:500}
-.job h3{margin:4px 0 2px}
+.tl{position:relative;margin:34px 0 0;padding:0;list-style:none;display:grid;gap:34px}
+.tl::before{content:"";position:absolute;left:11px;top:10px;bottom:10px;border-left:2px dashed color-mix(in srgb,var(--moss) 60%,transparent)}
+.job{position:relative;padding-left:48px}
+.job::before{content:"";position:absolute;left:3px;top:5px;width:14px;height:14px;border-radius:50%;background:var(--bg);border:3px solid var(--moss)}
+.job.now::before{left:0;top:2px;width:0;height:0;border-radius:0;background:none;border:0;border-left:12px solid transparent;border-right:12px solid transparent;border-bottom:20px solid var(--accent)}
+.when{font:500 13px/1.4 var(--mono);color:var(--accent)}
+.job h3{font-size:21px;margin:6px 0 3px}
 .org{color:var(--soft);font-size:15.5px;margin-bottom:8px}
 .job ul{margin:0;padding-left:18px}
 .job li{margin-bottom:5px}
-
-/* creds */
-.creds{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:24px}
-@media(max-width:760px){.creds{grid-template-columns:minmax(0,1fr)}}
-.cred{border-top:3px solid var(--r4);padding-top:12px}
-.cred b{display:block;font-size:16px}
-.cred span{color:var(--soft);font-size:15px}
-
+.creds{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:48px}
+.cred{padding:20px;background:var(--surface);border:1px solid var(--line);border-radius:14px}
+.cred svg{width:26px;height:26px;fill:none;stroke:var(--accent);stroke-width:2;stroke-linecap:round;stroke-linejoin:round;margin-bottom:10px}
+.cred b{display:block;font:700 17px/1.25 var(--display);font-stretch:112%;margin-bottom:4px}
+.cred span{color:var(--soft);font-size:15px;line-height:1.5}
 /* life */
-.life{position:relative;background:#0b1a2c;color:#e6eef7;padding:150px 0 80px;overflow:hidden}
-.cave{position:absolute;top:0;left:0;width:100%;height:110px;display:block}
+.life{position:relative;background:var(--forest2);color:#e7eee9;padding:0 0 90px;overflow:hidden;isolation:isolate}
+.life .art{position:absolute;inset:0;width:100%;height:100%;z-index:-1;stroke:var(--topo);stroke-opacity:.12}
+.ridge{display:block;width:100%;height:clamp(60px,9vw,120px);fill:var(--bg)}
+.life .wrap{padding-top:56px}
 .life h2{color:#fff}
-.life .lede{color:#c7d8ea;opacity:1}
-.life-head{max-width:720px;margin-bottom:28px}
-.son{display:flex;gap:18px;align-items:center;background:#ff8a5c;color:#1b1310;border-radius:18px;padding:22px 24px;margin-bottom:20px}
-.son svg{flex:none;width:44px;height:44px;fill:#1b1310}
-.son h3{font-size:20px;margin-bottom:4px}
+.life .sec{color:var(--copper)}
+.life .lede{color:var(--mist)}
+.life-head{max-width:720px;margin-bottom:30px}
+.son{display:flex;gap:20px;align-items:center;background:linear-gradient(120deg,#f09a62,#d9683a);color:#1d110a;border-radius:18px;padding:24px 26px;margin-bottom:18px;transition:transform .22s}
+.son:hover{transform:translateY(-3px)}
+.son svg{flex:none;width:46px;height:46px;fill:#1d110a}
+.son h3{font-size:22px;margin-bottom:4px}
 .son p{margin:0;font-size:16px}
 .tiles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
-@media(max-width:900px){.tiles{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:560px){.tiles{grid-template-columns:minmax(0,1fr)}.life{padding-top:120px}.son{align-items:flex-start;padding:20px}}
-.tile{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:16px;padding:22px}
-.tile svg{width:40px;height:40px;fill:none;stroke:#ff8a5c;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round;margin-bottom:12px}
-.tile h3{color:#fff;font-size:18px;margin-bottom:6px}
-.tile p{margin:0;color:#c7d8ea;font-size:15.5px}
-
+.tile{background:rgba(255,255,255,.045);border:1px solid rgba(197,214,204,.14);border-radius:16px;padding:24px;transition:transform .22s,background .22s,border-color .22s}
+.tile:hover{transform:translateY(-4px);background:rgba(255,255,255,.075);border-color:rgba(232,138,82,.5)}
+.tile svg{width:42px;height:42px;fill:none;stroke:var(--copper);stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round;margin-bottom:14px}
+.tile h3{color:#fff;font-size:19px;margin-bottom:7px}
+.tile p{margin:0;color:var(--mist);font-size:15.5px;line-height:1.55}
 /* contact */
-.contact{background:var(--deep);color:#fff;text-align:center;padding:80px 0}
-.contact h2{color:#fff}
-.contact p{color:#c7d8ea;max-width:52ch;margin:0 auto 22px}
-.mail{font-family:Sora,sans-serif;font-size:clamp(22px,3.4vw,32px);color:#fff;text-decoration:none;border-bottom:3px solid #ff8a5c;overflow-wrap:anywhere}
-.contact .btn{border-color:#fff;color:#fff;margin-top:22px}
-.copied{display:block;min-height:22px;margin-top:10px;font-size:14px;color:#c7d8ea}
-footer{padding:26px 0;font-size:14px;color:var(--soft);text-align:center}
+.contact{position:relative;background:var(--forest);color:#fff;text-align:center;padding:96px 0;overflow:hidden;isolation:isolate;border-top:1px solid rgba(197,214,204,.12)}
+.contact .art{position:absolute;inset:0;width:100%;height:100%;z-index:-1;stroke:var(--topo);stroke-opacity:.18}
+.contact h2{color:#fff;font-size:clamp(36px,6vw,60px)}
+.contact .sec{justify-content:center;color:var(--copper)}
+.contact .sec::after{display:none}
+.contact p{color:var(--mist);max-width:52ch;margin:0 auto 26px}
+.mail{display:inline-block;font:700 clamp(22px,4vw,38px)/1.2 var(--display);font-stretch:112%;color:#fff;text-decoration:none;background:linear-gradient(var(--copper),var(--copper)) 0 100%/100% 3px no-repeat;padding-bottom:6px;overflow-wrap:anywhere;transition:background-size .25s,color .25s}
+.mail:hover{color:var(--copper)}
+.contact .btn{color:#fff;border-color:rgba(255,255,255,.45);margin-top:26px}
+.copied{display:block;min-height:22px;margin-top:12px;font-size:14px;color:var(--mist)}
+footer{padding:26px 0;font:500 13px var(--mono);color:var(--soft);text-align:center}
+/* motion */
+.js .reveal{opacity:0;transform:translateY(18px);transition:opacity .7s ease,transform .7s ease}
+.js .reveal.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.js .reveal{opacity:1;transform:none;transition:none}*{transition:none!important}}
+/* responsive */
+@media(max-width:900px){.two,.case{grid-template-columns:minmax(0,1fr)}.two{gap:36px}.tiles{grid-template-columns:repeat(2,minmax(0,1fr))}.legend{grid-template-columns:repeat(2,minmax(0,1fr))}.fig:nth-child(3){padding-left:0;border-left:0}.fig:nth-child(n+3){border-top:1px solid rgba(197,214,204,.18);margin-top:22px}}
+@media(max-width:760px){.cards,.creds{grid-template-columns:minmax(0,1fr)}.bm-g{display:none}}
+@media(max-width:560px){
+ section{padding:60px 0}.wrap{padding:0 18px}
+ header .wrap{gap:6px;padding:0 12px}.mark{font-size:17px;gap:6px}.mark svg{width:17px}
+ nav a{font-size:14px;padding:10px 6px}nav a::after{left:6px;right:6px}
+ .lede{font-size:17px}
+ .card{padding:22px}.case{padding:24px 20px;gap:28px}
+ .tiles{grid-template-columns:minmax(0,1fr)}
+ .son{align-items:flex-start;padding:20px;gap:16px}.son svg{width:38px;height:38px}
+ .fig{padding-right:12px}.fig+.fig{padding-left:14px}.fig:nth-child(3){padding-left:0}
+ .stats{grid-template-columns:minmax(0,1fr)}
+ .btn{flex:1 1 auto;justify-content:center}
+}
 </style>
 </head>
 <body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="topo" viewBox="0 0 1440 800" preserveAspectRatio="xMaxYMid slice"><path class="c1" d="M0 151 32 121 94 32 126 0 M0 296 24 298 40 290 48 281 57 264 74 216 87 192 112 160 152 121 192 92 300 32 344 0 M0 336 32 333 56 321 77 296 104 247 120 224 160 184 231 128 356 48 423 0 M0 368 40 359 67 344 91 320 129 264 160 234 290 128 484 0 M0 437 20 424 80 396 109 376 168 317 242 264 264 240 308 184 352 144 392 117 522 40 580 0 M38 800 30 776 27 752 28 728 36 704 47 688 56 679 97 656 112 644 121 632 125 616 120 602 109 592 96 586 48 572 32 561 24 553 14 536 8 512 10 488 17 472 32 456 43 448 134 400 248 318 264 303 280 282 328 200 349 176 368 160 416 127 560 43 618 0 M154 800 143 792 129 776 123 760 123 744 128 728 137 712 179 664 193 640 198 616 195 592 184 565 168 544 144 528 88 512 78 504 76 496 78 488 85 480 96 472 160 450 192 435 216 417 248 386 280 352 298 328 315 296 344 224 359 200 384 174 438 136 584 52 650 0 M222 704 240 701 255 704 266 712 268 720 264 736 252 752 232 764 216 766 199 760 192 752 190 736 200 718 208 711 222 704 M398 800 376 787 353 768 292 704 289 696 280 632 263 560 258 528 258 496 268 456 287 416 336 332 347 304 367 240 379 216 392 198 415 176 456 147 608 59 633 40 678 0 M608 800 520 767 456 758 432 752 408 739 392 721 384 704 380 688 379 664 384 624 385 600 380 576 358 496 356 464 358 440 366 408 398 328 420 248 432 224 444 208 478 176 521 144 552 126 616 95 641 80 730 0 M1440 795 1272 794 1160 800 1056 797 969 800 M1440 780 1376 783 1264 782 1160 787 1064 782 1016 783 904 788 829 800 M670 800 616 779 528 735 504 729 448 727 432 721 421 712 412 696 410 680 412 664 425 624 427 600 422 576 394 496 389 464 389 440 398 400 423 328 444 256 455 232 472 208 504 176 536 152 568 133 632 105 656 90 754 0 M1440 766 1384 771 1272 770 1168 775 1048 768 928 771 872 775 776 793 728 794 680 784 626 760 587 736 488 664 484 656 476 616 468 592 426 496 420 472 417 448 419 424 423 400 472 248 497 208 518 184 536 169 568 148 638 120 664 104 688 84 744 28 778 0 M1440 751 1376 759 1264 760 1176 764 1048 756 912 757 864 761 776 776 736 777 688 767 640 744 597 712 559 672 530 632 474 536 455 496 446 464 443 432 447 400 488 264 499 240 513 216 544 181 576 159 640 136 670 120 696 98 760 33 803 0 M1342 0 1376 13 1400 25 1422 40 1440 56 M1440 719 1408 730 1368 736 1200 744 1152 743 1040 733 904 730 864 731 784 741 752 742 718 736 681 720 649 696 619 664 526 528 504 488 493 456 489 424 491 392 503 344 523 280 544 232 554 216 569 200 593 184 656 164 680 152 704 133 785 48 816 24 858 0 M1308 0 1368 21 1392 32 1416 48 1440 71 M1440 700 1408 716 1368 725 1200 735 1152 734 1048 723 904 717 856 717 760 723 728 718 696 704 664 679 632 643 540 512 524 480 513 448 509 416 513 376 526 328 544 277 566 232 587 208 608 197 664 179 688 166 712 146 771 80 805 48 848 20 892 0 M1276 0 1360 28 1384 39 1416 61 1440 88 M1440 678 1416 697 1400 704 1373 712 1328 718 1208 726 1152 726 1048 713 896 704 760 703 720 691 690 672 658 640 616 586 574 528 549 488 536 456 529 424 529 392 537 352 553 304 575 256 592 233 608 220 672 195 704 174 728 150 784 85 827 48 852 32 880 18 938 0 M1236 0 1336 30 1376 46 1394 56 1413 72 1440 106 M1440 648 1431 664 1416 679 1400 689 1376 699 1320 710 1216 718 1160 718 1048 704 768 684 728 671 705 656 688 641 640 586 580 504 562 472 553 448 548 424 547 392 552 360 566 320 584 283 603 256 624 238 680 211 704 194 731 168 800 88 824 66 850 48 888 29 928 15 968 7 1027 0 M1440 457 1432 560 1426 600 1415 632 1398 656 1368 676 1320 691 1240 701 1168 703 952 677 832 659 784 649 752 636 728 621 696 593 656 548 624 507 607 480 592 448 585 424 583 400 585 376 594 344 608 318 625 296 648 275 696 241 728 214 806 120 839 88 880 61 928 41 1000 27 1128 16 1192 16 1248 24 1344 51 1384 72 1402 88 1415 104 1429 128 1440 155 M1440 370 1418 576 1410 608 1399 632 1376 656 1360 666 1336 676 1280 689 1208 696 1144 693 933 664 824 642 792 633 768 623 742 608 712 583 675 544 643 504 622 472 611 448 604 424 601 400 608 360 619 336 632 317 656 293 712 249 736 227 832 112 860 88 888 71 920 57 952 48 1048 34 1128 27 1176 26 1240 32 1320 52 1368 72 1384 83 1400 100 1414 120 1425 144 1440 197 M1105 40 1168 36 1216 38 1272 48 1336 67 1364 80 1384 96 1403 120 1417 152 1427 184 1433 216 1436 256 1437 296 1432 352 1407 568 1396 608 1382 632 1360 652 1328 668 1288 679 1248 685 1208 688 1168 688 945 656 880 643 824 627 793 616 768 603 744 587 720 566 688 533 658 496 638 464 627 440 621 408 622 384 629 360 642 336 664 310 744 240 768 213 821 144 856 109 896 82 944 63 1000 52 1105 40 M1145 48 1192 47 1240 51 1296 63 1336 76 1360 88 1379 104 1396 128 1407 152 1418 192 1424 232 1427 272 1426 320 1397 560 1386 600 1372 624 1360 637 1344 649 1320 661 1296 669 1232 680 1168 680 976 652 904 637 858 624 816 609 784 593 760 577 728 550 693 512 668 480 650 448 641 416 641 392 647 368 660 344 680 320 760 245 847 136 888 102 928 82 976 68 1048 58 1145 48 M1123 72 1176 68 1224 69 1280 77 1320 88 1344 100 1366 120 1381 144 1395 184 1406 248 1407 312 1373 560 1360 597 1339 624 1312 643 1272 658 1216 666 1152 664 976 634 928 622 885 608 817 576 768 540 740 512 713 480 698 456 688 432 684 408 686 392 691 376 704 352 784 264 856 169 888 138 928 112 968 98 1024 86 1123 72 M1160 80 1208 79 1248 82 1287 88 1315 96 1336 107 1352 120 1368 142 1379 168 1389 208 1395 248 1398 288 1396 328 1365 544 1353 584 1339 608 1311 632 1272 649 1216 659 1160 657 1013 632 936 614 872 589 840 572 810 552 781 528 750 496 727 464 715 440 709 416 711 392 716 376 731 352 799 272 870 176 895 152 916 136 952 118 1000 104 1090 88 1160 80 M1118 96 1176 91 1224 90 1272 95 1312 106 1336 120 1351 136 1364 160 1376 200 1387 264 1387 320 1352 552 1340 584 1320 612 1292 632 1256 645 1232 650 1200 652 1144 647 992 619 951 608 912 594 860 568 807 528 783 504 763 480 748 456 738 432 735 416 736 400 740 384 752 360 816 278 871 200 901 168 936 143 976 126 1029 112 1118 96 M1153 104 1208 101 1256 104 1296 112 1320 123 1336 137 1352 164 1366 208 1375 256 1378 296 1376 336 1357 440 1346 528 1336 566 1322 592 1299 616 1269 632 1232 642 1176 643 1104 633 986 608 917 584 862 552 815 512 795 488 779 464 768 440 764 424 763 408 766 392 780 360 880 216 918 176 952 153 995 136 1080 116 1153 104 M1175 128 1248 128 1272 132 1296 142 1310 152 1322 168 1333 192 1344 224 1355 280 1355 328 1335 432 1323 528 1317 552 1306 576 1285 600 1258 616 1224 625 1184 627 1120 619 1024 599 968 582 922 560 889 536 864 512 839 480 824 448 819 424 820 400 830 368 847 336 909 240 936 210 960 192 1000 171 1056 152 1120 136 1175 128 M1161 144 1200 141 1240 143 1272 150 1291 160 1307 176 1320 200 1336 245 1343 280 1345 304 1343 336 1324 424 1314 512 1305 552 1292 576 1272 596 1248 609 1216 617 1160 616 1072 601 1005 584 952 563 911 536 880 504 855 464 846 432 845 416 848 392 864 352 911 272 944 231 976 206 1024 183 1096 158 1161 144 M1164 160 1200 158 1233 160 1264 168 1280 178 1296 195 1312 223 1324 256 1331 288 1330 336 1311 424 1302 512 1295 544 1283 568 1264 588 1240 601 1208 608 1160 607 1073 592 1013 576 968 558 934 536 902 504 882 472 875 456 871 432 870 416 874 392 890 352 926 288 944 264 960 247 1000 219 1056 192 1112 171 1164 160 M1139 184 1176 178 1208 177 1240 183 1260 192 1280 209 1296 232 1310 264 1316 288 1318 312 1316 336 1297 424 1291 504 1284 536 1273 560 1259 576 1240 588 1216 595 1168 597 1104 588 1048 576 992 556 957 536 930 512 908 480 896 448 895 416 905 376 933 320 962 280 988 256 1027 232 1093 200 1139 184 M1167 232 1200 231 1232 241 1248 252 1260 264 1270 280 1276 296 1280 312 1280 336 1266 416 1261 504 1251 536 1239 552 1224 563 1200 570 1176 572 1128 569 1080 561 1045 552 1008 536 984 520 967 504 955 488 944 464 941 448 941 424 947 400 958 376 984 337 1016 307 1120 249 1144 238 1167 232 M1147 280 1184 272 1200 273 1216 279 1230 288 1240 299 1247 312 1251 328 1252 352 1245 424 1244 488 1240 512 1232 529 1217 544 1201 552 1184 555 1152 557 1104 553 1064 544 1032 532 1008 519 984 497 973 480 965 456 965 432 971 408 984 382 1008 354 1048 326 1147 280 M1131 336 1168 332 1192 339 1206 352 1214 376 1220 456 1218 496 1211 512 1205 520 1192 529 1172 536 1144 539 1112 538 1080 533 1056 525 1032 514 1016 502 1000 483 991 464 989 448 993 424 1005 400 1019 384 1040 368 1064 356 1096 345 1131 336 M1069 392 1096 385 1120 384 1144 389 1163 400 1176 418 1185 448 1184 478 1176 496 1167 504 1150 512 1128 516 1104 516 1080 512 1064 507 1048 498 1035 488 1029 480 1021 464 1019 448 1023 432 1040 409 1069 392"/><path class="c2" d="M0 399 48 383 80 365 102 344 152 284 224 229 286 168 314 144 359 112 536 0 M522 800 448 785 416 774 384 753 364 728 356 712 349 688 339 608 319 520 316 480 320 448 333 408 370 328 395 240 416 206 448 176 493 144 528 122 624 70 652 48 705 0 M1374 0 1408 17 1440 41 M1440 736 1408 743 1368 748 1184 754 1144 753 1048 744 896 743 856 747 776 759 744 760 704 752 667 736 632 711 594 672 565 632 504 536 482 496 471 464 467 432 470 400 479 360 506 272 528 224 544 202 560 186 591 168 648 150 680 133 704 111 773 40 800 19 829 0 M1440 595 1436 616 1427 640 1416 658 1400 673 1376 686 1352 694 1280 705 1208 711 1160 710 1056 696 952 687 776 666 744 655 712 634 680 603 637 552 601 504 582 472 568 432 565 400 568 368 578 336 594 304 616 275 639 256 688 226 720 201 744 175 795 112 832 77 872 50 920 30 984 17 1104 6 1176 4 1232 10 1336 40 1376 56 1399 72 1415 88 1440 127 M1093 64 1160 58 1208 58 1256 63 1312 76 1342 88 1365 104 1384 128 1399 160 1413 224 1417 296 1413 352 1387 552 1376 592 1360 619 1337 640 1304 657 1272 666 1232 672 1200 674 1160 672 968 641 920 630 873 616 808 588 784 574 756 552 728 526 702 496 680 464 668 440 662 416 663 392 670 368 679 352 698 328 768 259 840 165 872 132 912 104 952 88 1000 77 1093 64 M1128 120 1176 115 1232 114 1272 118 1303 128 1320 140 1336 161 1348 192 1360 236 1367 280 1366 328 1347 432 1336 520 1329 552 1314 584 1296 605 1272 621 1240 631 1192 636 1128 629 1008 604 968 593 936 580 886 552 840 512 809 472 798 448 793 432 792 400 796 384 807 360 885 240 920 199 952 174 992 155 1054 136 1128 120 M1140 208 1168 202 1200 200 1224 204 1248 215 1264 227 1281 248 1293 272 1299 296 1300 336 1282 424 1278 496 1272 528 1261 552 1248 566 1232 577 1208 584 1168 585 1104 578 1056 567 1008 550 970 528 945 504 929 480 919 448 919 416 927 384 952 336 976 303 1000 282 1027 264 1101 224 1140 208 M1090 440 1104 441 1115 448 1119 456 1119 464 1113 472 1104 475 1088 475 1080 471 1074 464 1072 456 1076 448 1090 440"/>
+</symbol>
+</svg>
 <header>
   <div class="wrap">
-    <a class="mark" href="#top">Andrew<span>D</span></a>
+    <a class="mark" href="#top" aria-label="Andrew Davidson, back to top"><svg viewBox="0 0 20 16" aria-hidden="true"><path d="M0 16 8 2l4 6 2.5-3L20 16Z"/></svg>Andrew D.</a>
     <nav aria-label="Sections">
       <a href="#about">About</a>
       <a href="#work">Work</a>
@@ -149,62 +197,56 @@ footer{padding:26px 0;font-size:14px;color:var(--soft);text-align:center}
     </nav>
   </div>
 </header>
-
 <main id="top">
 <section class="hero">
-  <div class="wrap">
-    <span class="place">Andrew Davidson · Blue Ridge Mountains, Virginia</span>
-    <h1>I run complex programs, and I build the AI tools that make them easier to run.</h1>
+  <svg class="topo art" aria-hidden="true"><use href="#topo"/></svg>
+  <div class="wrap inner">
+    <span class="place"><i></i>Andrew Davidson · Blue Ridge Mountains, VA</span>
+    <h1>I run complex programs, and I build the <em>AI tools</em> that make them easier to run.</h1>
     <p class="lede">Operations and program leader with 10+ years in aerospace and defense manufacturing. I pair EVMS, integrated scheduling and Lean Six Sigma with hands-on Python, SQL and AI development, so teams get clear answers and decisions faster.</p>
     <div class="cta">
-      <a class="btn main" href="#contact">Get in touch</a>
-      <a class="btn" href="#work">See my work</a>
+      <a class="btn main" href="#contact">Get in touch <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4"/></svg></a>
+      <a class="btn ghost" href="#work">See my work</a>
+    </div>
+    <div class="legend">
+      <div class="fig"><b>10+</b><span>years leading aerospace and defense programs</span></div>
+      <div class="fig"><b>55+</b><span>domestic and international projects supported to delivery</span></div>
+      <div class="fig"><b>55x</b><span>leverage building an AI platform in about 40 hours</span></div>
+      <div class="fig"><b>1</b><span>business founded, grown and sold</span></div>
     </div>
   </div>
-  <svg class="ridges" viewBox="0 0 1440 420" preserveAspectRatio="none" aria-hidden="true">
-    <circle cx="1080" cy="150" r="70" fill="var(--sun)" opacity=".9"/>
-    <path fill="var(--r1)" d="M0 210 C120 170 220 150 330 175 S540 120 660 150 S860 95 980 135 S1200 110 1300 140 S1400 150 1440 145 V420 H0Z"/>
-    <path fill="var(--r2)" d="M0 260 C140 215 260 205 380 230 S600 180 730 205 S930 165 1060 195 S1280 185 1440 200 V420 H0Z"/>
-    <path fill="var(--r3)" d="M0 300 C150 265 300 255 430 280 S650 240 800 262 S1010 230 1150 255 S1340 250 1440 262 V420 H0Z"/>
-    <path fill="var(--r4)" d="M0 345 C170 310 330 305 480 325 S720 292 880 312 S1100 288 1250 306 S1390 312 1440 310 V420 H0Z"/>
-    <path fill="var(--r5)" d="M0 385 C180 360 360 356 520 370 S800 345 960 362 S1220 348 1440 360 V420 H0Z"/>
-  </svg>
+  <svg class="edge" viewBox="0 0 1440 80" preserveAspectRatio="none" aria-hidden="true"><path d="M0 80V58l70-20 60 14 90-34 70 22 50-12 80 30 90-40 60 18 70-26 80 30 60-10 90 26 70-34 80 22 60-14 90 30 70-26 60 12 80-20 60 16 40-8v56Z"/></svg>
 </section>
-
-<div class="figs">
-  <div class="wrap">
-    <div class="fig"><b>10+</b><span>years leading aerospace and defense programs</span></div>
-    <div class="fig"><b>55+</b><span>domestic and international projects supported to delivery</span></div>
-    <div class="fig"><b>55x</b><span>leverage building an AI platform in about 40 hours</span></div>
-    <div class="fig"><b>1</b><span>business founded, grown and sold</span></div>
-  </div>
-</div>
-
 <section id="about">
   <div class="wrap two">
-    <div>
+    <div class="reveal">
+      <p class="sec">01 About</p>
       <h2>Clear decisions from messy data</h2>
       <p>Most of my career has been spent where cost, schedule and production meet: turning labor, material and quality problems into decisions, owners and recovery plans that leadership and customers can act on.</p>
       <p>I started in program integration and master scheduling on a large international aircraft portfolio, ran East Coast operations for a marketing firm, built and sold my own renovation company, and now lead operations for aerospace and defense manufacturing programs.</p>
       <p>Along the way I started writing the tools I wished I had. Today that means AI-enabled, agentic workflows that let people who don't write SQL ask plain-English questions of production, cost and schedule data and get answers they can trust.</p>
     </div>
-    <div class="caps">
-      <div class="cap"><h3>Program execution</h3><p>EVMS, integrated master schedules, CPI/SPI analysis, risk and recovery planning.</p></div>
-      <div class="cap"><h3>Operations and continuous improvement</h3><p>Lean Six Sigma Green Belt, SOPs, cross-functional alignment across manufacturing, quality, finance and supply chain.</p></div>
-      <div class="cap"><h3>AI-enabled tools</h3><p>Agentic workflows, MCP and REST integrations, natural-language querying, validation and automated reporting.</p></div>
-      <div class="cap"><h3>Analytics and code</h3><p>Python, Flask, SQL, JavaScript, forecasting models and decision dashboards.</p></div>
+    <div class="caps reveal">
+      <div class="cap"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 20h18M6 16V9M11 16V5M16 16v-4M21 16V8"/></svg><div><h3>Program execution</h3><p>EVMS, integrated master schedules, CPI/SPI analysis, risk and recovery planning.</p></div></div>
+      <div class="cap"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12a8 8 0 1 1-3-6.2M20 4v5h-5"/></svg><div><h3>Operations and continuous improvement</h3><p>Lean Six Sigma Green Belt, SOPs, cross-functional alignment across manufacturing, quality, finance and supply chain.</p></div></div>
+      <div class="cap"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v3M12 18v3M3 12h3M18 12h3"/><rect x="7" y="7" width="10" height="10" rx="2"/><path d="M10 12h4"/></svg><div><h3>AI-enabled tools</h3><p>Agentic workflows, MCP and REST integrations, natural-language querying, validation and automated reporting.</p></div></div>
+      <div class="cap"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m8 7-5 5 5 5M16 7l5 5-5 5M14 4l-4 16"/></svg><div><h3>Analytics and code</h3><p>Python, Flask, SQL, JavaScript, forecasting models and decision dashboards.</p></div></div>
     </div>
   </div>
 </section>
-
-<section id="work" class="alt">
+<svg class="rule" viewBox="0 0 1440 34" preserveAspectRatio="none" aria-hidden="true"><path d="M0 9c160-10 260 8 420 2s300-12 460-2 340 6 560-4"/><path d="M0 17c180-9 280 8 440 3s300-11 460-2 320 6 540-3"/><path d="M0 25c170-8 290 7 450 3s300-10 460-2 330 5 530-2"/></svg>
+<section id="work">
   <div class="wrap">
-    <h2>Selected work</h2>
-    <p class="lede">A few projects that show how I work: find the real problem, build what fixes it, and make the result easy for others to use.</p>
+    <div class="reveal">
+      <p class="sec">02 Work</p>
+      <h2>Selected work</h2>
+      <p class="lede">A few projects that show how I work: find the real problem, build what fixes it, and make the result easy for others to use.</p>
+    </div>
     <div class="cards">
-      <article class="card big">
+      <article class="card case reveal">
+        <svg class="topo art" aria-hidden="true"><use href="#topo"/></svg>
         <div>
-          <span class="kind">AI and data</span>
+          <span class="kind">Case study · AI and data</span>
           <h3>Manufacturing intelligence platform</h3>
           <ul>
             <li>Created and own an AI platform that connects ERP, production, labor, contract and engineering data behind natural-language questions and decision dashboards.</li>
@@ -213,15 +255,20 @@ footer{padding:26px 0;font-size:14px;color:var(--soft);text-align:center}
             <li>Added a command center, prediction scorecard, proactive health checks and automated reports, built with Python/Flask, SQL, REST APIs and JavaScript.</li>
           </ul>
         </div>
-        <div class="flow" aria-label="How a question flows through the platform">
-          <div class="step"><i>1</i>Someone asks a question in plain English</div>
-          <div class="step"><i>2</i>The agent routes it to the right data sources</div>
-          <div class="step"><i>3</i>It writes and runs the query, then checks the result</div>
-          <div class="step"><i>4</i>The answer comes back as a briefing or dashboard</div>
-          <div class="stat"><span class="big-num">~40 hrs</span><span>to build the first version with AI-assisted engineering, about 55x faster than the traditional estimate</span></div>
+        <div>
+          <ol class="flow" aria-label="How a question flows through the platform">
+            <li><b>1</b><span>Someone asks a question in plain English</span></li>
+            <li><b>2</b><span>The agent routes it to the right data sources</span></li>
+            <li><b>3</b><span>It writes and runs the query, then checks the result</span></li>
+            <li><b>4</b><span>The answer comes back as a briefing or dashboard</span></li>
+          </ol>
+          <div class="stats">
+            <div class="stat"><b>~40 hrs</b><span>to build the first version with AI-assisted engineering</span></div>
+            <div class="stat"><b>55x</b><span>faster than the traditional estimate</span></div>
+          </div>
         </div>
       </article>
-      <article class="card">
+      <article class="card reveal">
         <span class="kind">Program leadership</span>
         <h3>Cross-functional program recovery</h3>
         <ul>
@@ -230,7 +277,7 @@ footer{padding:26px 0;font-size:14px;color:var(--soft);text-align:center}
           <li>Turn cost, schedule, material and quality constraints into escalation decisions, owners and follow-up.</li>
         </ul>
       </article>
-      <article class="card">
+      <article class="card reveal">
         <span class="kind">Process improvement</span>
         <h3>Logistics and process redesign</h3>
         <ul>
@@ -239,7 +286,7 @@ footer{padding:26px 0;font-size:14px;color:var(--soft);text-align:center}
           <li>At Lockheed Martin, led improvements that cut waste 15% and saved 30% of departmental time.</li>
         </ul>
       </article>
-      <article class="card">
+      <article class="card reveal">
         <span class="kind">Entrepreneurship</span>
         <h3>Home Project Solutions</h3>
         <ul>
@@ -248,7 +295,7 @@ footer{padding:26px 0;font-size:14px;color:var(--soft);text-align:center}
           <li>Built the company's website, marketing and operating processes myself.</li>
         </ul>
       </article>
-      <article class="card">
+      <article class="card reveal">
         <span class="kind">Scheduling and EVMS</span>
         <h3>International aircraft portfolio</h3>
         <ul>
@@ -259,12 +306,15 @@ footer{padding:26px 0;font-size:14px;color:var(--soft);text-align:center}
     </div>
   </div>
 </section>
-
+<svg class="rule" viewBox="0 0 1440 34" preserveAspectRatio="none" aria-hidden="true"><path d="M0 9c160-10 260 8 420 2s300-12 460-2 340 6 560-4"/><path d="M0 17c180-9 280 8 440 3s300-11 460-2 320 6 540-3"/><path d="M0 25c170-8 290 7 450 3s300-10 460-2 330 5 530-2"/></svg>
 <section id="experience">
   <div class="wrap">
-    <h2>Experience</h2>
-    <div class="tl">
-      <div class="job now">
+    <div class="reveal">
+      <p class="sec">03 Career</p>
+      <h2>Experience</h2>
+    </div>
+    <ol class="tl">
+      <li class="job now reveal">
         <div class="when">2023 to present</div>
         <h3>Deputy Program Manager, Operations</h3>
         <div class="org">Aerospace and defense manufacturing</div>
@@ -272,45 +322,43 @@ footer{padding:26px 0;font-size:14px;color:var(--soft);text-align:center}
           <li>Lead cross-functional execution for a portfolio of military aircraft programs.</li>
           <li>Created and own the AI manufacturing intelligence platform described above.</li>
         </ul>
-      </div>
-      <div class="job">
+      </li>
+      <li class="job reveal">
         <div class="when">2019 to 2022</div>
         <h3>Owner and Operator</h3>
         <div class="org">Home Project Solutions · Woodstock, GA</div>
         <ul><li>Founded, scaled and sold a residential renovation business.</li></ul>
-      </div>
-      <div class="job">
+      </li>
+      <li class="job reveal">
         <div class="when">2013 to 2019</div>
         <h3>Program Integration and Control, Master Scheduling</h3>
         <div class="org">Lockheed Martin Aeronautics · Marietta, GA</div>
         <ul><li>C-130 program integration, master scheduling, EVMS, risk and finance across an international portfolio.</li></ul>
-      </div>
-      <div class="job">
+      </li>
+      <li class="job reveal">
         <div class="when">2011 to 2013</div>
         <h3>General Operations and Logistics Manager</h3>
         <div class="org">Aspen Marketing · Atlanta, GA</div>
         <ul><li>Led East Coast operations across sales, design, production, logistics, IT support and training.</li></ul>
-      </div>
-    </div>
-
+      </li>
+    </ol>
     <div class="creds">
-      <div class="cred"><b>BA, History (Pre-Law)</b><span>Lee University, 2011 · minor in Religion · study abroad, UK</span></div>
-      <div class="cred"><b>Lean Six Sigma Green Belt</b><span>Earned 2014</span></div>
-      <div class="cred"><b>Former PMP</b><span>Project Management Institute · plus program management, risk, finance and leadership training</span></div>
+      <div class="cred reveal"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 9l10-5 10 5-10 5Z"/><path d="M6 11v5c3 2.5 9 2.5 12 0v-5M22 9v6"/></svg><b>BA, History (Pre-Law)</b><span>Lee University, 2011 · minor in Religion · study abroad, UK</span></div>
+      <div class="cred reveal"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="9" r="6"/><path d="m8.5 14-1.5 7 5-3 5 3-1.5-7"/></svg><b>Lean Six Sigma Green Belt</b><span>Earned 2014</span></div>
+      <div class="cred reveal"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 8h8M8 12h8M8 16h5"/></svg><b>Former PMP</b><span>Project Management Institute · plus program management, risk, finance and leadership training</span></div>
     </div>
   </div>
 </section>
-
 <section id="life" class="life">
-  <svg class="cave" viewBox="0 0 1440 260" preserveAspectRatio="none" aria-hidden="true">
-    <path fill="var(--bg)" d="M0 0 H1440 V52 C1340 60 1290 96 1210 84 S1080 40 990 58 S860 118 770 104 S650 50 560 64 S420 110 330 92 S180 44 90 58 S20 72 0 66Z"/>
-  </svg>
+  <svg class="topo art" aria-hidden="true"><use href="#topo"/></svg>
+  <svg class="ridge" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true"><path d="M0 0H1440V44l-60 22-80-40-70 30-60-18-90 46-80-34-60 20-100-52-70 36-60-14-90 40-80-30-70 22-90-48-70 34-60-16-100 44-70-28-60 14-90-36-60 20-40-8Z"/></svg>
   <div class="wrap">
-    <div class="life-head">
-      <h2>Off the clock</h2>
+    <div class="life-head reveal">
+      <p class="sec">04 Off the clock</p>
+      <h2>Outdoors, underground or in the shop</h2>
       <p class="lede">I like building things and figuring out how they work, whether that's a cabinet, a drone or the history of the hills I live in. Most weekends find me outdoors, underground or in the shop.</p>
     </div>
-    <div class="son">
+    <div class="son reveal">
       <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 41s-15-9.2-15-20a8.5 8.5 0 0 1 15-5.5A8.5 8.5 0 0 1 39 21c0 10.8-15 20-15 20Z"/></svg>
       <div>
         <h3>Time with my son</h3>
@@ -318,32 +366,32 @@ footer{padding:26px 0;font-size:14px;color:var(--soft);text-align:center}
       </div>
     </div>
     <div class="tiles">
-      <article class="tile">
+      <article class="tile reveal">
         <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 3v20"/><rect x="17" y="23" width="14" height="10" rx="5"/><path d="M24 33v12M10 45c4-6 9-8 14-8s10 2 14 8"/></svg>
         <h3>Vertical caver</h3>
         <p>I rappel into cave pits and climb back out on rope. Careful rigging and checking every piece of gear is the whole game.</p>
       </article>
-      <article class="tile">
+      <article class="tile reveal">
         <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M10 38C10 20 22 9 40 8c0 18-11 30-29 30Z"/><path d="M10 38 30 18"/></svg>
         <h3>Naturalist</h3>
         <p>Fishing the New River and mountain trout streams, and learning the plants, wildlife and weather of the Blue Ridge.</p>
       </article>
-      <article class="tile">
+      <article class="tile reveal">
         <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M6 30h28l8-8H14Z"/><path d="M6 30v6h28v-6M34 30l8-8v6l-8 8"/><path d="M20 22l4-12h6l-2 12"/></svg>
         <h3>Builder and woodworker</h3>
         <p>I like making things with my hands, from woodworking projects to full renovations. I founded and ran a renovation company before selling it.</p>
       </article>
-      <article class="tile">
+      <article class="tile reveal">
         <svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="7"/><path d="M24 5v6M24 37v6M5 24h6M37 24h6M10.6 10.6l4.2 4.2M33.2 33.2l4.2 4.2M10.6 37.4l4.2-4.2M33.2 14.8l4.2-4.2"/></svg>
         <h3>Maker and fixer</h3>
         <p>3D printing, drone and RC aircraft repair, small engines and dirt bikes. If it's broken, I want to know why.</p>
       </article>
-      <article class="tile">
+      <article class="tile reveal">
         <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M12 6h22a4 4 0 0 1 4 4v28a4 4 0 0 1-4 4H14a4 4 0 0 1-4-4V8"/><path d="M10 8a4 4 0 0 1 4-2M17 15h14M17 22h14M17 29h9"/></svg>
         <h3>Local historian</h3>
         <p>I research Grayson County, Virginia from primary sources: census records, deeds and archaeology reports, including its Native American sites.</p>
       </article>
-      <article class="tile">
+      <article class="tile reveal">
         <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M3 40 17 18l8 11 6-8 14 19Z"/><circle cx="35" cy="10" r="4"/></svg>
         <h3>Mountain homestead</h3>
         <p>At about 3,000 feet: a garden, beehives, maple tapping, wood heat I cut and split myself, and my own weather station.</p>
@@ -351,9 +399,10 @@ footer{padding:26px 0;font-size:14px;color:var(--soft);text-align:center}
     </div>
   </div>
 </section>
-
 <section id="contact" class="contact">
-  <div class="wrap">
+  <svg class="topo art" aria-hidden="true"><use href="#topo"/></svg>
+  <div class="wrap reveal">
+    <p class="sec">05 Contact</p>
     <h2>Let's talk</h2>
     <p>Email is the best way to reach me.</p>
     <a class="mail" href="mailto:andrew@andrewd.net">andrew@andrewd.net</a><br>
@@ -362,18 +411,23 @@ footer{padding:26px 0;font-size:14px;color:var(--soft);text-align:center}
   </div>
 </section>
 </main>
-
 <footer>© <span id="yr">2026</span> Andrew Davidson · AndrewD.net</footer>
-
 <script>
 {
-  const yr = document.getElementById('yr');
-  yr.textContent = new Date().getFullYear();
+  document.documentElement.classList.add('js');
+  document.getElementById('yr').textContent = new Date().getFullYear();
   const btn = document.getElementById('copy'), out = document.getElementById('copied');
   btn.addEventListener('click', async () => {
     try { await navigator.clipboard.writeText('andrew@andrewd.net'); out.textContent = 'Copied.'; }
     catch (e) { out.textContent = 'Copy failed. The address is andrew@andrewd.net'; }
   });
+  const els = document.querySelectorAll('.reveal');
+  if (!('IntersectionObserver' in window) || matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    els.forEach(e => e.classList.add('in'));
+  } else {
+    const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), {rootMargin: '0px 0px -8% 0px', threshold: 0.08});
+    els.forEach(e => io.observe(e));
+  }
 }
 </script>
 </body>
