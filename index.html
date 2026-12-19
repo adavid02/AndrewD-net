@@ -93,14 +93,14 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline-off
 .kind{display:inline-block;font:500 12.5px/1 var(--mono);color:var(--accent);margin-bottom:12px}
 .card h3{font-size:21px}
 .card ul{margin:14px 0 0;padding:0;list-style:none;color:var(--soft);font-size:15.5px}
-.card li{position:relative;padding-left:20px;margin-bottom:8px;line-height:1.5}
-.card li::before{content:"";position:absolute;left:2px;top:.6em;width:7px;height:7px;border:1.5px solid var(--moss);transform:rotate(45deg)}
+.card ul li{position:relative;padding-left:20px;margin-bottom:8px;line-height:1.5}
+.card ul li::before{content:"";position:absolute;left:2px;top:.6em;width:7px;height:7px;border:1.5px solid var(--moss);transform:rotate(45deg)}
 .case{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:40px;padding:clamp(26px,4vw,44px);background:radial-gradient(110% 120% at 100% 0%,#1f4036 0%,var(--forest) 50%,var(--forest2) 100%);color:#fff;border:0;overflow:hidden;isolation:isolate}
 .case .art{position:absolute;inset:0;width:100%;height:100%;z-index:-1;stroke:var(--topo);stroke-opacity:.16}
 .case .kind{color:var(--copper)}
 .case h3{font-size:clamp(24px,3vw,32px);font-weight:800}
 .case ul{color:#d3e1d8}
-.case li::before{border-color:var(--copper)}
+.case ul li::before{border-color:var(--copper)}
 .case:hover{box-shadow:0 26px 50px -26px rgba(10,30,24,.8)}
 .flow{list-style:none;margin:0;padding:0;display:grid;gap:0}
 .flow li{position:relative;display:flex;gap:14px;align-items:flex-start;padding:0 0 18px;font-size:15.5px;color:#e4ede7;line-height:1.45}
@@ -172,6 +172,7 @@ footer{padding:26px 0;font:500 13px var(--mono);color:var(--soft);text-align:cen
  header .wrap{gap:6px;padding:0 12px}.mark{font-size:17px;gap:6px}.mark svg{width:17px}
  nav a{font-size:14px;padding:10px 6px}nav a::after{left:6px;right:6px}
  .lede{font-size:17px}
+ .place{font-size:12px;padding:6px 11px;gap:8px}
  .card{padding:22px}.case{padding:24px 20px;gap:28px}
  .tiles{grid-template-columns:minmax(0,1fr)}
  .son{align-items:flex-start;padding:20px;gap:16px}.son svg{width:38px;height:38px}
